@@ -1,0 +1,1 @@
+# QuickTrend-Shop
